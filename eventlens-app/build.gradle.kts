@@ -1,6 +1,6 @@
 plugins {
     java
-    id("com.gradleup.shadow") version "9.4.1"
+    id("com.gradleup.shadow") version "9.4.2"
 }
 
 
@@ -11,7 +11,7 @@ dependencies {
     implementation(project(":eventlens-stream-kafka"))
     implementation(project(":eventlens-api"))
     implementation(project(":eventlens-cli"))
-    implementation("ch.qos.logback:logback-classic:1.5.32")
+    implementation("ch.qos.logback:logback-classic:1.5.34")
 }
 
 // Build the React UI before processing resources

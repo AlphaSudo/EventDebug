@@ -1,7 +1,7 @@
 plugins {
     java
-    id("org.owasp.dependencycheck") version "12.2.0"
-    id("org.cyclonedx.bom") version "3.2.0"
+    id("org.owasp.dependencycheck") version "12.2.2"
+    id("org.cyclonedx.bom") version "3.2.4"
 }
 
 // Shared versions
@@ -10,9 +10,9 @@ val jacksonVersion      = "2.17.2"
 val hikariVersion       = "5.1.0"
 val kafkaVersion        = "3.7.1"
 val picocliVersion      = "4.7.6"
-val slf4jVersion        = "2.0.17"
-val logbackVersion      = "1.5.32"
-val junitVersion        = "6.0.3"
+val slf4jVersion        = "2.0.18"
+val logbackVersion      = "1.5.34"
+val junitVersion        = "6.1.0"
 val assertjVersion      = "3.27.7"
 val testcontainersVersion = "1.20.1"
 val caffeineVersion     = "3.1.8"
